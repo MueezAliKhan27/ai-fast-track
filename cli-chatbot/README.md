@@ -331,6 +331,6 @@ Roughly from easiest to hardest:
 ## Author
 
 Your Name  
-[GitHub](https://github.com/<your-username>) · [LinkedIn](https://www.linkedin.com/in/<your-profile>)
+[GitHub](https://github.com/MueezAliKhan27) · [LinkedIn](https://www.linkedin.com/in/abdulmueezkhan)
 
 Part of a learning path toward AI engineering: CLI chatbot, then summarizer, semantic search, RAG over a PDF, FastAPI and Docker, and a tool-calling agent.
